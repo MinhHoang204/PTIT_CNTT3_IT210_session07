@@ -1,0 +1,15 @@
+<form th:action="@{/restaurant/profile}"
+      th:object="${restaurantProfile}"
+      method="post">
+
+    <label>Tên cửa hàng:</label>
+    <input type="text" th:field="*{restaurantName}" />
+
+    <label>Số điện thoại:</label>
+    <input type="text" th:field="*{phoneNumber}" />
+
+    <label>Đang mở cửa:</label>
+    <input type="checkbox" th:field="*{active}" />
+
+    <button type="submit">Lưu</button>
+</form>
